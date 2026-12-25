@@ -1,0 +1,10 @@
+{
+  "scripts": {
+    "dev": "bun --watch src",
+    "test": "bun run dev/test",
+    "test:w": "bun --watch dev/test"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.5.0"
+  }
+}
