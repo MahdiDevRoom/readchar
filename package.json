@@ -12,14 +12,12 @@
     "url": "http://github.com/mahdiDevRoom/readchar"
   },
   "type": "module",
-  "scripts": {
-    "dev": "bun --watch src",
-    "test": "bun run dev/test",
-    "test:w": "bun --watch dev/test",
-    "build": "bun dev/build",
-    "build:w": "bun --watch dev/build"
-  },
-  "devDependencies": {
-    "@types/bun": "^1.5.0"
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
   }
 }
