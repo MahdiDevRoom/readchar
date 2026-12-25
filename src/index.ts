@@ -1,3 +1,11 @@
+/**
+ * @name readchar
+ * @version 1.0.0
+ * @author MahdiDevRoom
+ * @license MIT
+ * @see http://github.com/mahdiDevRoom/readchar
+ */
+
 import { stdin } from 'node:process';
 import { emitKeypressEvents } from 'node:readline';
 import { EventEmitter } from 'node:events';
