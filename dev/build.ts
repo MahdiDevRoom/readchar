@@ -37,7 +37,6 @@ const result = await Bun.build({
   format: 'esm',
   dts: true,
   banner,
-  external: ['ansi'],
 });
 
 if (!result.success) {
