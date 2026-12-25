@@ -6,12 +6,31 @@ A lightweight keyboard input library for Node.js, written in TypeScript.
 
 **Bun**
 ```bash
-bun add @mahdidevroom/readchar
+bun add github:MahdiDevRoom/readchar
 ```
 
 **Npm**
 ```bash
-npm install @mahdidevroom/readchar
+npm install github:MahdiDevRoom/readchar
+```
+
+### Troubleshooting
+
+#### npm 12.x:
+```bash
+npm install github:MahdiDevRoom/readchar --allow-git=all
+```
+
+Or
+
+```bash
+npm config set allow-git=all
+npm i github:MahdiDevRoom/readchar
+```
+
+#### npm 11.x:
+```bash
+npm install github:MahdiDevRoom/readchar --userconfig=/dev/null
 ```
 
 ## Usage
@@ -19,7 +38,7 @@ npm install @mahdidevroom/readchar
 ### Read a single key
 
 ```ts
-import Readchar from '@mahdidevroom/readchar';
+import Readchar from 'readchar';
 
 const { char, key } = await Readchar.read();
 
@@ -29,7 +48,7 @@ console.log(char, key);
 ### Listen for keypress events
 
 ```ts
-import Readchar from '@mahdidevroom/readchar';
+import Readchar from 'readchar';
 
 const reader = Readchar.createReader();
 
